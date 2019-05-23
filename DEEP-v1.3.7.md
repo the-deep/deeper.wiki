@@ -5,5 +5,6 @@ client          | https://github.com/the-deep/client/releases/tag/release-v1.3.6
 react store | https://github.com/the-deep/react-store/tree/release-v1.3.4
 
 ### Assessment
-- Add customized excel export
-- Remove separate donor field in organization
+- Added customized excel export
+- Removed separate donor field in organization
+- Removed Donor warning logic
