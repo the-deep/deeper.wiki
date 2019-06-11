@@ -1,7 +1,7 @@
 repo | branch
 ---------------|--------------------------------------------------------------------------
-server        | https://github.com/the-deep/server/releases/tag/rc-v1.3.8
-client          | https://github.com/the-deep/client/releases/tag/rc-v1.3.7
+server        | https://github.com/the-deep/server/tree/rc-v1.3.9
+client          | https://github.com/the-deep/client/tree/rc-v1.3.8
 react store | https://github.com/the-deep/react-store/tree/rc-v1.3.5
 
 ### General
