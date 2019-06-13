@@ -1,7 +1,7 @@
 repo | branch
 ---------------|--------------------------------------------------------------------------
-server        | https://github.com/the-deep/server/tree/rc-v1.3.8
-client          | https://github.com/the-deep/client/tree/rc-v1.3.7
+server        | https://github.com/the-deep/server/releases/tag/release-v1.3.8
+client          | https://github.com/the-deep/client/releases/tag/release-v1.3.7
 react store | https://github.com/the-deep/react-store/tree/release-v1.3.4
 
 ### Assessment

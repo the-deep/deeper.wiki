@@ -1,8 +1,8 @@
 **Releases**
 
 - [v1.3.10](DEEP-v1.3.10) *Pre-release Tabular*
-- [v1.3.9](DEEP-v1.3.9) *Pre-release Ary fix*
-- [v1.3.8](DEEP-v1.3.8) *Latest release*
+- [v1.3.9](DEEP-v1.3.9) *Latest release*
+- [v1.3.8](DEEP-v1.3.8)
 - [v1.3.7](DEEP-v1.3.7)
 - [v1.3.6](DEEP-v1.3.6)
 - [v1.3.5](DEEP-v1.3.5)
