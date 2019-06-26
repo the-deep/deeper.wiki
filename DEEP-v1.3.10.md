@@ -5,18 +5,18 @@ client          | https://github.com/the-deep/client/tree/rc-v1.3.8
 react store | https://github.com/the-deep/react-store/tree/rc-v1.3.5
 
 ### General
-- Improvements to UI/UX components such as buttons, inputs, pop-ups and tables.
-- Fixed an issue with overlapping widgets in the Entries list Page.
-- Added Grid View feature for leads.
-- Fixed Tabular view and Grid view switch logic for Leads.
-- Fixed choppy loading of leads in Grid View.
+- Improvements to UI/UX components including buttons, inputs, pop-ups and tables.
+- Fixed an issue with overlapping widgets in the Entries list page.
+- Added Grid View feature for Leads.
+- Fixed Tabular view and Grid View switch logic for Leads.
+- Fixed choppy loading of Leads in Grid View.
 - Added support for theme switching. Visible in the palette in the Navigation Bar.
 - Added markdown formatted documentation for visualization components.
 
 ### Assessments
-- Added HNO and CNA tabs in assessment. HNO tab is visible on selecting 'Humanitarian Needs Overview' from family option in Metadata tab. CNA tab is visible on selecting either Joint or Harmonized Coordination option in Metadata. HNO tab supersedes CNA when both options are selected.
+- Added HNO and CNA tabs in Assessments. HNO tab is visible by selecting 'Humanitarian Needs Overview' from the family option in the Metadata tab. CNA tab is visible by selecting either Joint or Harmonized Coordination option in Metadata. HNO tab supersedes CNA when both options are selected.
 - Questionnaires in the form of 'Yes/No' buttons are visible in HNO/CNA tab. Also, different scoring topics are visible at the top in HNA/CNO tab.
-- Added HNO/CNA scoring mechanism to Assessment Export.
+- Added HNO/CNA scoring mechanism to the Assessments export.
 
 ### Analysis Framework
 - Added filters in Projects AF page.
@@ -46,7 +46,6 @@ react store | https://github.com/the-deep/react-store/tree/rc-v1.3.5
 - Added grid in histogram.
 
 
-
 ### Export
 - Export now supports multiple fonts.
 - Added SI prefix separators in export.
@@ -54,9 +53,9 @@ react store | https://github.com/the-deep/react-store/tree/rc-v1.3.5
 - Removed border for graphs.
 - Date in export is now treated as strings.
 - Resolved issues with too many bar names.
-- Added Ability to re-trigger export through admin panel.
+- Added ability to re-trigger export through admin panel.
 - Added pending image message during export.
 
 ### Technical
 - Updated Sentry SDK.
-- Upgraded packages for enabling redis ssl in celery.
+- Upgraded packages for enabling Redis SSL in celery.
