@@ -1,8 +1,8 @@
 repo | branch
 ---------------|--------------------------------------------------------------------------
-server        | https://github.com/the-deep/server/tree/rc-v1.3.9
-client          | https://github.com/the-deep/client/tree/rc-v1.3.8
-react store | https://github.com/the-deep/react-store/tree/rc-v1.3.5
+server        | https://github.com/the-deep/server/releases/tag/release-v1.3.9
+client          | https://github.com/the-deep/client/releases/tag/release-v1.3.8
+react store | https://github.com/the-deep/react-store/releases/tag/release-v1.3.5
 
 ### General
 - Improvements to UI/UX components including buttons, inputs, pop-ups and tables.
@@ -10,7 +10,6 @@ react store | https://github.com/the-deep/react-store/tree/rc-v1.3.5
 - Added Grid View feature for Leads.
 - Fixed Tabular view and Grid View switch logic for Leads.
 - Fixed choppy loading of Leads in Grid View.
-- Added support for theme switching. Visible in the palette in the Navigation Bar.
 - Added markdown formatted documentation for visualization components.
 
 ### Assessments
