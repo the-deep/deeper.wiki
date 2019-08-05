@@ -1,7 +1,7 @@
 **Releases**
 
-- [v1.3.15](DEEP-v1.3.15) *Pre-release for private projects & frameworks*
-- [v1.3.14](DEEP-v1.3.14) *Latest release*
+- [v1.3.15](DEEP-v1.3.15) *Latest release*
+- [v1.3.14](DEEP-v1.3.14)
 - [v1.3.13](DEEP-v1.3.13)
 - [v1.3.12](DEEP-v1.3.12)
 - [v1.3.11](DEEP-v1.3.11)
