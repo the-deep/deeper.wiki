@@ -1,6 +1,8 @@
 **Releases**
 
-- [v1.3.20](DEEP-v1.3.20) *Latest release*
+- [v1.3.22](DEEP-v1.3.22) *Latest release*
+- [v1.3.21](DEEP-v1.3.21)
+- [v1.3.20](DEEP-v1.3.20)
 - [v1.3.19](DEEP-v1.3.19)
 - [v1.3.18](DEEP-v1.3.18)
 - [v1.3.17](DEEP-v1.3.17)
