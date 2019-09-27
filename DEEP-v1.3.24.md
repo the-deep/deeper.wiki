@@ -10,6 +10,9 @@ react store | https://github.com/the-deep/react-store/releases/tag/release-v1.3.
 -   Users can filter Leads using EMM risk-factors, keywords and entities
 -   Leads with EMM tags associated with it will have ‘EMM’ button next to title in Leads Table and Leads grid view
 
+[[images/release-v1.3.24/emm.png]]
+[[images/release-v1.3.24/emm-open.png]]
+
 ## Connectors
 -   Made improvements to how the data is pulled to show projects in the connectors page
 -   Disabled the connectors form if a user has removed themselves from a given connector
@@ -22,6 +25,8 @@ react store | https://github.com/the-deep/react-store/releases/tag/release-v1.3.
 -   Users can assign other users to a comment and start a thread/discussion
 -   Comments and replies can be edited and removed
 -   Threads can be resolved
+
+[[images/release-v1.3.24/comments.png]]
 
 ## Author/Publisher Registry
 #### Add Leads page
