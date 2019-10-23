@@ -15,3 +15,6 @@ react store | https://github.com/the-deep/react-store/releases/tag/release-v1.3.
 
 ## Analysis Framework
 - Fixed color input selection in scale widget
+
+## Leads
+- Force fill extracted data in all fields while creating/editing leads
