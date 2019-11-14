@@ -1,8 +1,8 @@
 repo | branch
 ---------------|--------------------------------------------------------------------------
-server        | https://github.com/the-deep/server/tree/rc-v1.3.23
-client          | https://github.com/the-deep/client/tree/rc-v1.3.22
-react store | https://github.com/the-deep/react-store/tree/rc-v1.3.15
+server        | https://github.com/the-deep/server/releases/tag/release-v1.3.23
+client          | https://github.com/the-deep/client/releases/tag/release-v1.3.22
+oreact store | https://github.com/the-deep/react-store/releases/tag/release-v1.3.15
 
 ## General
 - Fix styling inconsistencies throughout site
