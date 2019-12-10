@@ -2,7 +2,7 @@ repo | branch
 ---------------|--------------------------------------------------------------------------
 server        | https://github.com/the-deep/server/releases/tag/release-v1.3.24
 client          | https://github.com/the-deep/client/releases/tag/release-v1.3.23
-oreact store | https://github.com/the-deep/react-store/releases/tag/release-v1.3.15
+react store | https://github.com/the-deep/react-store/releases/tag/release-v1.3.15
 
 ## Leads
 - Fix thumbnail not being generated bug
@@ -10,3 +10,6 @@ oreact store | https://github.com/the-deep/react-store/releases/tag/release-v1.3
 
 ## Organizations
 - Connect with reliefweb to fetch latest organizations
+
+## Export
+- Add author field in word and pdf export
