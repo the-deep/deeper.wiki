@@ -44,7 +44,6 @@ react store | https://github.com/the-deep/react-store/releases/tag/release-v1.3.
 - Change date example from 25th Dec 1994 to 24th march 2005.
 - Added grid in histogram.
 
-
 ### Export
 - Export now supports multiple fonts.
 - Added SI prefix separators in export.
