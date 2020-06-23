@@ -21,7 +21,7 @@ re map | https://github.com/the-deep/re-map/releases/tag/release-v1.1.0
 - Display `projects` that use the selected framework
 
 ## Add Leads & Chrome Extension
-- Titles of PDF documents can be automagically extracted using the `pdftitle` library
+- Titles of PDF documents can be automagically extracted using the `pdftitle` library by clicking on the eye icon
 - Add title extraction option for local files, Google Drive and Dropbox uploads
 - Add suggestions for title of Leads from URLs or file names and from content extraction
 - Add option for user to format title in title case or capitalize the first letter of title\
