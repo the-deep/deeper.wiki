@@ -5,7 +5,7 @@ client          | https://github.com/the-deep/client/releases/tag/release-v1.4.9
 react store | https://github.com/the-deep/react-store/releases/tag/release-v1.4.6
 re map | https://github.com/the-deep/re-map/releases/tag/release-v1.1.0
 
-## Geo widget
+## Geo Widget
 - Added the ability to draw polygons in the map selection widget, in addition to just selecting administrative areas
 - When a polygon is drawn over a region, all the geo areas falling under that polygon
     will be selected and displayed in export as well\
