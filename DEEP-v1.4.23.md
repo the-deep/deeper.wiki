@@ -35,3 +35,6 @@ react store | https://github.com/the-deep/react-store/releases/tag/release-v1.4.
 
 - Add ability to hide/expand filters
 - Add `entry type` multi-select filter
+
+## Leads Search Field
+- Add ability to search for the Authoring Organization on the search field
