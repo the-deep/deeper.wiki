@@ -1,7 +1,7 @@
 | repo | branch | 
 | --- | --- |
 | server | https://github.com/the-deep/server/releases/tag/release-v2.4.1 |
-| client | https://github.com/the-deep/client/releases/tag/release-v2.4.1 |
+| client | https://github.com/the-deep/client/releases/tag/release-v2.4.2 |
 | ary_client | https://github.com/the-deep/client/releases/tag/release-only-ary-v1.1.1 |
 
 ## Explore DEEP Dashboard
