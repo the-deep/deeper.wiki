@@ -1,6 +1,6 @@
 **Releases**
 
-- [v2.4.4](DEEP-v2.4.5) *Latest Release*
+- [v2.4.5](DEEP-v2.4.5) *Latest Release*
 - [v2.4.4](DEEP-v2.4.4)
 - [v2.4.3](DEEP-v2.4.3)
 - [v2.4.2](DEEP-v2.4.2)
