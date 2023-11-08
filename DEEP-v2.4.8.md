@@ -1,7 +1,7 @@
 | repo | branch |
 | --- | --- |
-| server | https://github.com/the-deep/server/releases/tag/release-v2.4.7 | TBD
-| client | https://github.com/the-deep/client/releases/tag/release-v2.4.14 | TBD
+| server | https://github.com/the-deep/server/releases/tag/release-v2.4.7 TBD| 
+| client | https://github.com/the-deep/client/releases/tag/release-v2.4.14 TBD| 
 
 ## DEEP Analysis Module
 We are thrilled to introduce the latest release of the DEEP Analysis Module, a powerful tool for creating and conducting detailed analyses. This module empowers you to delve into the depths of your data and derive valuable insights. In this release, we have added a range of new features and enhancements to elevate your analytical capabilities.
