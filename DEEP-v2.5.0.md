@@ -93,10 +93,6 @@ Here's what's new:
 `Publishing Your Report:` When you're ready to share your report, click 'Publish,' and make your version public. You can then copy the URL and share it with others.
 
 ## DEEP Support
-- Remove assisted tagging switch: Assisted Tagging will be available for the users with permission for assisted tagging regardless of the switch.
-
-![assisted-tagging](https://github.com/the-deep/deeper/assets/51225380/fba20497-a9be-4cf2-8ded-a00c98abd0bf)
-- Update reliefweb countries
 - Add the ability to enable dashboard in project settings
 
 ![dashboard](https://github.com/the-deep/deeper/assets/51225380/3b8a4d48-8c79-4792-abae-a4532af0bed1)
