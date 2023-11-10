@@ -1,7 +1,7 @@
 | repo | branch |
 | --- | --- |
-| server | https://github.com/the-deep/server/releases/tag/release-v2.5.0 | 
-| client | https://github.com/the-deep/client/releases/tag/release-v2.5.0 | 
+| server | https://github.com/the-deep/server/releases/tag/release-v2.5.1 | 
+| client | https://github.com/the-deep/client/releases/tag/release-v2.5.1 | 
 
 ## DEEP Analysis Module
 We are thrilled to introduce the latest release of the DEEP Analysis Module, a powerful tool for creating and conducting detailed analyses. This module empowers you to delve into the depths of your data and derive valuable insights. In this release, we have added a range of new features and enhancements to elevate your analytical capabilities.
@@ -96,3 +96,5 @@ Here's what's new:
 - Add the ability to enable dashboard in project settings
 
 ![dashboard](https://github.com/the-deep/deeper/assets/51225380/3b8a4d48-8c79-4792-abae-a4532af0bed1)
+- Fix top taggers and top sourcers listing
+- Add Ochaopt proxy
