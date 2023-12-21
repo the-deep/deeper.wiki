@@ -1,5 +1,6 @@
 **Releases**
 
+- [v2.5.3](DEEP-v2.5.3) *Unreleased*
 - [v2.5.2](DEEP-v2.5.2) *Latest Release*
 - [v2.5.1](DEEP-v2.5.1)
 - [v2.5.0](DEEP-v2.5.0)
