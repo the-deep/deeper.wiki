@@ -21,4 +21,6 @@ We understand manual extraction and tagging are resource-intensive, especially d
 - The option to manually select and classify excerpts remains available.
 - The option to manually select excerpts and have assisted tagging remains available.
 
+You can also watch [this video](https://www.youtube.com/watch?v=EgFG5Dkug7Y) for a better understanding.
+
 For now, accuracy is highest with the Natural Language Processing (NLP) friendly framework available on DEEP as “DEEP Generic NLP Enabled Framework.” Improving performance with custom frameworks is a priority in upcoming releases.
