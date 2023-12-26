@@ -1,7 +1,7 @@
 | repo | branch |
 | --- | --- |
-| server | https://github.com/the-deep/server/releases/tag/release-v2.5.3 | 
-| client | https://github.com/the-deep/client/releases/tag/release-v2.5.2 | 
+| server | https://github.com/the-deep/server/releases/tag/release-v2.5.5 | 
+| client | https://github.com/the-deep/client/releases/tag/release-v2.5.3 | 
 | ary-client | https://github.com/the-deep/client/releases/tag/release-v1.1.1 | 
 
 ## Automatic Extraction & Classification
