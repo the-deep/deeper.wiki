@@ -1,7 +1,7 @@
 | repo | branch |
 | --- | --- |
 | server | https://github.com/the-deep/server/releases/tag/release-v2.5.6 | 
-| client | https://github.com/the-deep/client/releases/tag/release-v2.5.5 | 
+| client | https://github.com/the-deep/client/releases/tag/release-v2.5.6 | 
 | ary-client | https://github.com/the-deep/client/releases/tag/release-v1.1.1 | 
 
 ## Updates
