@@ -13,6 +13,7 @@
     - Confidential Sources
     - Old Sources
     - Sources from old connectors
+    - Sources in projects using analytical framework that has disabled assisted tagging
     - Sources with no simplified texts
 ![image](https://github.com/the-deep/deeper/assets/51225380/e34edb06-7b88-4db6-8c4c-e573a1eb5bce)
 
