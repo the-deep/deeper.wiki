@@ -2,8 +2,6 @@
 | --- | --- |
 | server | https://github.com/the-deep/server/releases/tag/release-v2.6.0 | 
 | client | https://github.com/the-deep/client/releases/tag/release-v2.6.0 | 
-| ary-client | https://github.com/the-deep/client/releases/tag/release-v1.1.1 | 
-
 
 ## DEEP Assessment Registry
 We're excited to welcome you to the DEEP guidance on the Assessment Registry.
