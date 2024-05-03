@@ -29,11 +29,17 @@ Customize different blocks in your report for a tailored presentation.
 
 **Adding blocks:** Introduce new content blocks by hovering over the desired area and using the '+' buttons.
 Adding content: Add content to your report by selecting the button on the edge of a block. The block will be ready for text, images, or other elements.
+
 **Headings:** Use headings to create clear section titles. Customize the style, size, and alignment.
+
 **Text content:** Use the text input field for narrative content. Emphasize key information using bold and italic formatting.
+
 **Adding images:** Upload images to enhance your report. Include 'Alternate text' and a 'Caption' for context.
+
 **Embedded URL:** Embed URLs like videos or PDFs. Customize their appearance for consistency.
-**Adding charts:** Upload data (excel format) to create bar charts. You can also conveniently format the chart components easily
+
+**Adding charts:** Upload data (excel format) to create bar charts. You can also conveniently format the chart components easily.
+
 **Adding maps:** Upload geojson data to include it in map visualization in your report.
 
 #### Publishing your report
