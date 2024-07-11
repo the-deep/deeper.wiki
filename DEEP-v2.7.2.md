@@ -6,7 +6,6 @@
 ## Additonal Features
 
 - Send contextual data to our NLP server for auto-clustering and auto-summarization of analytical statements. This additional context will help our model return more accurate results.
-![image](https://github.com/the-deep/deeper/assets/51225380/0b2b4959-efe0-46c7-b8b7-a9c71d92dc14)
 
 - Auto Clustering and Auto Summarization has been restricted for private projects and confidential sources to maintain document and data privacy.
 
