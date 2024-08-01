@@ -5,4 +5,4 @@
 
 ## Fixes
 
-- Breaking Excel Export has been fixed.
+- Failing Excel Export has been fixed.
