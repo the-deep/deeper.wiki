@@ -1,6 +1,6 @@
 | repo | branch |
 | --- | --- |
-| server | https://github.com/the-deep/server/releases/tag/release-v2.7. | 
+| server | https://github.com/the-deep/server/releases/tag/release-v2.7.6 | 
 | client | https://github.com/the-deep/client/releases/tag/release-v2.7.5 | 
 
 ## Fixes
